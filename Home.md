@@ -4,6 +4,8 @@ Bem-vindo à documentação da API da linha de câmeras IP da Intelbras. Esta AP
 
 Nossas câmeras IP possuem uma interface de comunicação baseada em TCP/IP (Ethernet), tornando a integração simples e independente do sistema operacional e da linguagem de programação utilizados. Neste documento, você encontrará todos os detalhes necessários para utilizar a API e integrar facilmente com nossas câmeras IP.
 
+***
+
 ## Convenção de Sintaxe
 
 Em sintaxes de URL e nas descrições dos parâmetros da API, o texto em itálico dentro de colchetes angulares indica conteúdo que deve ser substituído por um valor ou string. Ao substituir a string de texto, os colchetes angulares também devem ser removidos. Por exemplo, `<server>` na sintaxe da URL é substituído pelo número de IP do servidor, e.g., 192.168.1.108.
@@ -21,13 +23,13 @@ A variável pode ser de diferentes tipos: _string_, _inteiro_, _bool_ ou _float_
 
 _"R/O"_ nos parâmetros significa se o parâmetro é obrigatório ou não. _"R"_ significa obrigatório(required), _"O"_ significa opcional.
 
-***
 
 
 As APIs HTTP suportam os protocolos _HTTP_ e _HTTPS_. Recomenda-se o uso de HTTPS para melhorar a segurança da rede.
 Os parâmetros de requisição e resposta das APIs HTTP possuem dois formatos: _key=value_ e _JSON_. Cada API HTTP escolherá um desses formatos, consulte os detalhes da API nos capítulos seguintes.
 
 ### Formato _key=value_
+
 Se a API HTTP utilizar o formato key=value para seus parâmetros, a sintaxe da URL será:
 
 `<protocol>://<server><abs_path>[?query]`
@@ -42,5 +44,9 @@ _query_: O campo de consulta é uma string de informações a serem interpretada
 
 Para APIs HTTP que utilizam o formato _key=value_ para seus parâmetros, geralmente não há corpo HTTP.
 
-Exemplo de Requisição: Requisição HTTP com parâmetros no formato _key=value_.
-
+**Exemplo de Requisição:** Requisição HTTP com parâmetros no formato _key=value_
+``` 
+GET http://192.168.1.108/cgi-bin/devVideoInput.cgi?action=getFocusStatus&channel=1 HTTP/1.1  
+User-Agent: client/1.0                                                                       
+Content-Length: 0                                                                            
+```
