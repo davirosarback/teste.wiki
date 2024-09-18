@@ -1,10 +1,13 @@
-## API - Cameras IP
+## API - Cameras IP Versão V3.35
 
 Bem-vindo à documentação da API da linha de câmeras IP da Intelbras. Esta API tem como objetivo fornecer informações e orientações sobre como integrar com os dispositivos de câmeras IP da Intelbras.
 
 Nossas câmeras IP possuem uma interface de comunicação baseada em TCP/IP (Ethernet), tornando a integração simples e independente do sistema operacional e da linguagem de programação utilizados. Neste documento, você encontrará todos os detalhes necessários para utilizar a API e integrar facilmente com nossas câmeras IP.
 
 ***
+
+
+
 
 ## Convenção de Sintaxe
 
