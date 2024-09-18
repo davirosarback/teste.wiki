@@ -1,0 +1,1 @@
+2024 © [Intelbras](https://intelbras.com.br/).
